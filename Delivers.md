@@ -1,0 +1,2 @@
+## Deliver 1: [Use cases and class diagram](https://github.com/PUJCompMovL1730/Tandem/tree/master/Diagrams)
+[<img src="https://github.com/PUJCompMovL1730/Tandem/blob/master/Diagrams/Use%20Case%20Model.png" width="49%">](https://raw.githubusercontent.com/PUJCompMovL1730/Tandem/master/Diagrams/Use%20Case%20Model.png "Use cases model")[<img src="https://github.com/PUJCompMovL1730/Tandem/blob/master/Diagrams/Class%20Diagram.png" width="49%">](https://raw.githubusercontent.com/PUJCompMovL1730/Tandem/master/Diagrams/Class%20Diagram.png "Class diagram")
