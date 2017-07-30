@@ -4,7 +4,14 @@
 
 ### Cesar Alejandro Guayara ([mcdrak](https://github.com/mcdrak))
 
+7th Semester studen of Systems Engineering with emphases on Computer Graphics and Information Security. Interested and working on Game Development and Design.
+
 #### Programming languages
+- C++
+- Java
+- C#
+- Javascript
+- Typescript
 
 ### Jose Rafael Domínguez ([josedn](https://github.com/josedn))
 
