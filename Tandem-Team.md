@@ -1,6 +1,6 @@
 ### Cesar Alejandro Guayara ([mcdrak](https://github.com/mcdrak))
 
-7th Semester studen of Systems Engineering with emphasis on Computer Graphics and Information Security. Information Security Reasearch Group Co-Founder ([White_Lab] (http://www.javeriana.edu.co/investigacion/semillero-de-investigacion-en-white-lab)) and Visual Computing Research Group Coordinator. Interested and working on Game Development and Design.
+7th Semester studen of Systems Engineering with emphasis on Computer Graphics and Information Security. Information Security Reasearch Group Co-Founder [White_Lab](http://www.javeriana.edu.co/investigacion/semillero-de-investigacion-en-white-lab) and Visual Computing Research Group Coordinator. Interested and working on Game Development and Design.
 
 #### Programming languages
 - C++
