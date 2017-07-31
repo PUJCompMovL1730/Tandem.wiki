@@ -11,7 +11,22 @@
 
 ### Jose Rafael Domínguez ([josedn](https://github.com/josedn))
 
+I'm José, a 8th semester student of System Engineering with emphases on Networks and Distributed Systems, and Software Construction, from Pontificia Universidad Javeriana.  I've been developing web apps and games since 2010, using a variety of languajes and platforms. Also, I like to play and produce music, I like to do sports eventually and I like to help people wherever possible.
+
+
 #### Programming languages
+- ActionScript
+- C/C++
+- C# .NET
+- HTML / CSS / JavaScript
+- Java
+- Lua
+- PHP
+- Python
+- SQL
+- TypeScript
+- Visual Basic .NET
+
 
 ### Juan Manuel Sánchez Lozano ([juanmsl](https://github.com/juanmsl))
 
